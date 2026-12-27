@@ -47,6 +47,8 @@ Two reviewers disagree about whether to pay a bill. Before taking a vote, check 
 - [Turing](https://www.turing.com/case-study/delivering-swe-bench-style-tasks-with-execution-grounded-validation) - Review a vendor case study on using execution to check software tasks.
 - [Handshake AI](https://support.joinhandshake.com/hc/en-us/articles/40802340168215-Projects-on-Handshake-AI) - Check how project matching, qualifications and pay structures are explained to workers.
 
+**Try a reviewer exercise.** Read Chapter 7 of [The Data Merchants](https://github.com/ipto-ai/the-data-merchants#contents), then have two people independently judge the same fictional brief in [RL-studio](https://github.com/ipto-ai/RL-studio#learn-by-doing) under Creative. Before comparing answers, ask each person which evidence would change their decision.
+
 ## Related lists
 
 [RL Environments](https://github.com/ipto-ai/awesome-rl-environments#readme) · [Agent Evaluation](https://github.com/ipto-ai/awesome-agent-evaluation#readme) · [AI Data Provenance](https://github.com/ipto-ai/awesome-ai-data-provenance#readme)
