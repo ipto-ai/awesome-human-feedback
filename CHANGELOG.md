@@ -9,4 +9,4 @@
 - Published 22 resources across 4 sections: How feedback becomes training data; Annotation and adjudication; Reward models and training; Supplier evidence.
 - Added a starting example, selection criteria and a process for reporting corrections.
 
-Dipankar Sarkar — project direction. AI-assisted research and editing.
+[Dipankar Sarkar](https://github.com/dipankar) — project direction. AI-assisted research and editing.
