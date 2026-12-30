@@ -28,7 +28,7 @@ Two reviewers disagree about whether to pay a bill. Before taking a vote, check 
 - [Doccano](https://github.com/doccano/doccano) - Prepare text classification and span labeling exercises for domain reviewers.
 - [CVAT](https://github.com/cvat-ai/cvat) - Review image regions and video tracks when the relevant evidence is visual.
 - [Crowd-Kit](https://github.com/Toloka/crowd-kit) - Compare aggregation methods when multiple workers judge the same examples.
-- [Inter-Annotator Agreement Calculator](https://groundsetdata.com/tools/inter-annotator-agreement-calculator) - Check how often two reviewers who judged the same items agree, with percent agreement and Cohen's kappa, before adjudicating disagreements.
+- [Inter-Annotator Agreement Calculator](https://groundsetdata.com/tools/inter-annotator-agreement-calculator) - Check agreement between reviewers before adjudicating disagreements, using percent agreement, Cohen's kappa for two raters, Fleiss' kappa for three or more raters, and Krippendorff's alpha for nominal, ordinal and interval data with missing ratings, with CSV/TSV loading, result download and share links.
 - [Cleanlab](https://github.com/cleanlab/cleanlab) - Prioritize potentially mislabeled examples for a second human review.
 
 ## Reward models and training
